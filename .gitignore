@@ -1,0 +1,26 @@
+.DS_Store
+.env
+.env.*
+courseware/.env
+.claude/
+.codex/
+assessment/
+reference/
+build/qa/
+courseware/archive/
+**/__pycache__/
+**/*.pyc
+labs/**/evidence/output/
+archive/
+build/
+courseware/build/
+.playwright-mcp/
+courseware/LG-*.md.bak
+courseware/AP-*
+
+# Facilitator Guide + Assessment Plan embed the answer keys and rubric:
+# trainer-only (Google Drive + TMS), never GitHub
+**/FG_*
+**/FG-*
+**/Assessment_Plan_*
+**/AP-*
