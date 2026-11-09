@@ -1,6 +1,6 @@
 # Agentic AI for Video Creation — Learner Guide
 
-TGS-2023036088 · Version 6.1 · Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
+TGS-2023036088 · Version 6.2 · Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
 
 ## How to Use This Guide
 
@@ -60,7 +60,7 @@ Over two days you build the studio in Claude Desktop and take the series from an
 
 ## Topic 1 — Creative Strategy and End-to-End Video Production with Agentic AI
 
-Slides 22–102 · LU1 · **LO1:** Develop editing strategies and work plans to achieve creative vision.
+Slides 23–103 · LU1 · **LO1:** Develop editing strategies and work plans to achieve creative vision.
 
 **Knowledge:** K1 — Types of quality issues in video content
 
@@ -676,13 +676,13 @@ Tip: Rather not type? Lab 1 has a prompt: Claude detects your system, shows you 
 
 **You'll produce:** A Claude project "Kopi & Coins – Ep1 micro-drama (TikTok)" with five skills on, Higgsfield connected, the studio brief in its knowledge, and LahLah Video open on your computer
 
-**Agent:** Claude Desktop — skills, the Higgsfield connector and a project  ·  **Time:** 30 min  ·  **K & A:** K5 (preview)  ·  **Slides:** 67–72
+**Agent:** Claude Desktop — skills, the Higgsfield connector and a project  ·  **Time:** 30 min  ·  **K & A:** K5 (preview)  ·  **Slides:** 68–73
 
 **Lab folder:** labs/lab-01-set-up-your-claude-video-studio/ — assets/skills/storytelling.zip, assets/skills/storyboard.zip, assets/skills/video-script.zip, assets/skills/higgsfield-video.zip, assets/skills/platform-publish.zip, assets/project-ep01-setup.pdf, assets/studio-brief.pdf, assets/setup-checklist.pdf
 
 ![Figure](courseware/assets/lg/lab-01-workflow.png)
 
-Figure — Lab 1 workflow (slide 68)
+Figure — Lab 1 workflow (slide 69)
 
 **Why each step matters**
 
@@ -872,13 +872,13 @@ Tip: The agent can draft the review; the producer owns the decisions.
 
 **You'll produce:** 01-idea__brief, 01-idea__script-v1 and 01-idea__script-review saved to the project knowledge
 
-**Agent:** Claude Desktop — the storytelling skill  ·  **Time:** 50 min  ·  **K & A:** K1, A1  ·  **Slides:** 81–87
+**Agent:** Claude Desktop — the storytelling skill  ·  **Time:** 50 min  ·  **K & A:** K1, A1  ·  **Slides:** 82–88
 
 **Lab folder:** labs/lab-02-plan-the-story-with-claude/ — assets/episode-01-idea.pdf, assets/script-review-template.pdf, assets/sample/script-v1.pdf, assets/sample/script-review.pdf
 
 ![Figure](courseware/assets/lg/lab-02-workflow.png)
 
-Figure — Lab 2 workflow (slide 82)
+Figure — Lab 2 workflow (slide 83)
 
 **Why each step matters**
 
@@ -1038,13 +1038,13 @@ A plan that hits its date has three features.
 
 **You'll produce:** 02-storyboard__ep01-approved.html, the asset bible, editing standards and work-plan.csv in the project
 
-**Agent:** Claude Desktop — the storyboard skill and artifacts  ·  **Time:** 60 min  ·  **K & A:** A2, A3  ·  **Slides:** 94–101
+**Agent:** Claude Desktop — the storyboard skill and artifacts  ·  **Time:** 60 min  ·  **K & A:** A2, A3  ·  **Slides:** 95–102
 
 **Lab folder:** labs/lab-03-storyboard-standards-and-work-plan/ — assets/character-bible-template.pdf, assets/storyboard-template.html, assets/editing-standards-template.pdf, assets/work-plan-template.csv, assets/sample/storyboard-approved.html, assets/sample/editing-standards.pdf
 
 ![Figure](courseware/assets/lg/lab-03-workflow.png)
 
-Figure — Lab 3 workflow (slide 95)
+Figure — Lab 3 workflow (slide 96)
 
 **Why each step matters**
 
@@ -1144,7 +1144,7 @@ Episode 1 exists on paper — fully planned.
 
 ## Topic 2 — AI-Assisted Video Editing, Storytelling and Quality Assurance
 
-Slides 103–144 · LU2 · **LO2:** Assess edited footage to enhance storytelling and ensure technical compliance.
+Slides 104–145 · LU2 · **LO2:** Assess edited footage to enhance storytelling and ensure technical compliance.
 
 **Knowledge:** K2 — Types of solutions to rectify quality issues; K3 — Parameters to assess video quality
 
@@ -1325,13 +1325,13 @@ Six habits that turn credits into a usable cut.
 
 **You'll produce:** Higgsfield folder "Kopi & Coins – Ep1 micro-drama (TikTok)" with reference stills, drafts and finals; clips saved as S01-SH01.mp4 …; lahlah-edit.json and captions.srt
 
-**Agent:** Claude Desktop + Higgsfield MCP — the video-script and higgsfield-video skills  ·  **Time:** 75 min  ·  **K & A:** K2, A4 (preparation)  ·  **Slides:** 115–121
+**Agent:** Claude Desktop + Higgsfield MCP — the video-script and higgsfield-video skills  ·  **Time:** 75 min  ·  **K & A:** K2, A4 (preparation)  ·  **Slides:** 116–122
 
 **Lab folder:** labs/lab-04-create-episode-1-in-higgsfield/ — assets/scene-prompts-ep01.pdf, assets/cinematic-effects-cheatsheet.pdf, assets/credit-plan-template.csv, assets/sample/lahlah-edit.json, assets/sample/captions.srt, assets/sample/status-table.pdf
 
 ![Figure](courseware/assets/lg/lab-04-workflow.png)
 
-Figure — Lab 4 workflow (slide 116)
+Figure — Lab 4 workflow (slide 117)
 
 **Why each step matters**
 
@@ -1630,13 +1630,13 @@ ffmpeg -i EP01_v1.mp4 -af loudnorm=print_format=summary -f null -
 
 **You'll produce:** EP01_v1.mp4 and EP01_v2.mp4, a story review, a QC report with values, and a fix log
 
-**Agent:** LahLah Video (or CapCut) + Claude Desktop  ·  **Time:** 60 min  ·  **K & A:** K2, K3, A4, A5  ·  **Slides:** 137–143
+**Agent:** LahLah Video (or CapCut) + Claude Desktop  ·  **Time:** 60 min  ·  **K & A:** K2, K3, A4, A5  ·  **Slides:** 138–144
 
 **Lab folder:** labs/lab-05-edit-review-and-refine-in-lahlah-video/ — assets/mock-clips/S01-SH01.mp4, assets/mock-clips/S02-SH01.mp4, assets/mock-clips/S03-SH01.mp4, assets/mock-clips/S04-SH01.mp4, assets/mock-clips/S05-SH01.mp4, assets/mock-clips/S06-SH01.mp4, assets/mock-clips/music-bed.mp3, assets/mock-clips/lahlah-edit.json, assets/mock-clips/captions.srt, assets/voice-commands.pdf, assets/story-review-template.pdf, assets/qc-checklist.pdf, assets/fix-log-template.csv, assets/sample/qc-report.pdf
 
 ![Figure](courseware/assets/lg/lab-05-workflow.png)
 
-Figure — Lab 5 workflow (slide 138)
+Figure — Lab 5 workflow (slide 139)
 
 **Why each step matters**
 
@@ -1719,7 +1719,7 @@ Episode 1 is made, reviewed and fixed.
 
 ## Topic 3 — Workflow Optimisation, Industry Compliance and Emerging Video Technologies
 
-Slides 145–174 · LU3 · **LO3:** Develop remedial actions to ensure industry compliance and facilitate the adoption of new technologies in visual editing.
+Slides 146–177 · LU3 · **LO3:** Develop remedial actions to ensure industry compliance and facilitate the adoption of new technologies in visual editing.
 
 **Knowledge:** K4 — Industry quality standards; K5 — Technologies that improve efficiency and quality of video edits
 
@@ -1865,13 +1865,13 @@ Tip: The last step is what makes a studio better: fix the process, not just the 
 
 **You'll produce:** kopi-compliance-review skill installed; a compliance report for EP01_v2; a remedial action plan; EP01_v3
 
-**Agent:** Claude Desktop — your own skill: kopi-compliance-review  ·  **Time:** 60 min  ·  **K & A:** K4, A6  ·  **Slides:** 155–160
+**Agent:** Claude Desktop — your own skill: kopi-compliance-review  ·  **Time:** 60 min  ·  **K & A:** K4, A6  ·  **Slides:** 156–161
 
 **Lab folder:** labs/lab-06-compliance-skill-and-remedial-actions/ — assets/skills/kopi-compliance-review.zip, assets/standards.pdf, assets/episode-01-v2-notes.pdf, assets/remedial-action-template.csv, assets/sample/compliance-report.pdf
 
 ![Figure](courseware/assets/lg/lab-06-workflow.png)
 
-Figure — Lab 6 workflow (slide 156)
+Figure — Lab 6 workflow (slide 157)
 
 **Why each step matters**
 
@@ -1993,13 +1993,13 @@ Track these weekly during the pilot. Decide with numbers.
 
 **You'll produce:** Project "Capstone – [FILM TITLE]"; your film exported as EP02_v1.mp4 (the video PP Task 3 asks you to upload); a private or draft upload with the AI label on; an adoption plan
 
-**Agent:** Claude Desktop + Higgsfield + LahLah Video — all skills, platform-publish  ·  **Time:** 55 min  ·  **K & A:** K5, A7  ·  **Slides:** 165–171
+**Agent:** Claude Desktop + Higgsfield + LahLah Video — all skills, platform-publish  ·  **Time:** 55 min  ·  **K & A:** K5, A7  ·  **Slides:** 166–172
 
 **Lab folder:** labs/lab-07-mini-capstone-your-own-short-film/ — assets/short-film-brief-template.pdf, assets/project-capstone-setup.pdf, assets/publish-checklist.pdf, assets/adoption-plan-template.pdf, assets/sample/short-film-brief.pdf, assets/sample/upload-plan.pdf, assets/sample/adoption-plan.pdf, assets/optional/episode-02-brief.pdf
 
 ![Figure](courseware/assets/lg/lab-07-workflow.png)
 
-Figure — Lab 7 workflow (slide 166)
+Figure — Lab 7 workflow (slide 167)
 
 **Why each step matters**
 
@@ -2071,15 +2071,47 @@ Figure — Lab 7 workflow (slide 166)
 
 Small and finished beats big and broken. Four good shots and a clean upload are the capstone.
 
+### Key ideas: the ethics of GenAI video
+
+#### AI Video Has a Bill, and Someone Else Pays It
+
+Close Topic 3 with the cost side of GenAI video. In January 2024 a finance worker at Arup in Hong Kong joined a video call with the company's "CFO" and colleagues, all deepfakes built from public footage, and made 15 transfers totalling HK$200 million (about US$25.6 million). CISAC's study with PMP Strategy puts 21% of audiovisual creators' revenue at risk by 2028, and 56% for dubbing and subtitling translators. MIT Technology Review measured about 3.4 million joules for one 5-second AI video, 700 times a high-quality image. In June 2025 Disney and Universal sued Midjourney for copying their characters, and Warner Bros. Discovery followed in September 2025. Which of these did your own capstone touch?
+
+Four numbers behind the ethics of GenAI video. Every clip you generate sits on top of them.
+
+- **$25M — One deepfake video call.** An Arup worker in Hong Kong sent HK$200M in 15 transfers after a call where the "CFO" and every colleague were deepfakes. (Hong Kong Police via CNN, Feb 2024)
+- **21% — Creators' income at risk.** Share of audiovisual creators' revenue at risk from GenAI by 2028. Dubbing and subtitling translators: 56%. (CISAC / PMP Strategy, Dec 2024)
+- **700× — Energy of one 5-second clip.** About 3.4 million joules: 700 times a high-quality AI image, or a microwave running for over an hour. (MIT Technology Review, May 2025)
+- **3 — Studios suing Midjourney.** Disney and Universal in June 2025 ("a bottomless pit of plagiarism"), then Warner Bros. Discovery over Superman and Batman. (CNBC, Jun 2025; AP, Sept 2025)
+
+Tip: Your capstone film already made these choices: whose face, whose style, how many drafts, and whether the label is on.
+
+#### Seven Lines Your Studio Never Crosses
+
+Seven ethical issues run through every AI video. Consent and likeness: the 2023 SAG-AFTRA contract requires consent and pay before a digital replica of an actor is made or used. Copyright: studios are suing image and video generators over training data and look-alike characters, so never prompt a named film, artist or character. Deepfakes: synthetic video of real people erodes trust in footage and enables fraud. Jobs: creators face real income loss, so credit and pay the people you work with. Bias: Bloomberg's review of 5,100 Stable Diffusion images found it exaggerates race and gender stereotypes, so cast deliberately. Environment: video generation is energy-hungry, which is one more reason to draft at 480p and upgrade only the keepers. Transparency: label AI media at upload; in Singapore, realistic deepfakes of election candidates are banned during elections under the 2024 amendment Act.
+
+The core ethical issues of GenAI video, each with a real case and the rule you follow in Claude and Higgsfield.
+
+| Issue | What already happened | Your rule |
+|---|---|---|
+| Consent and likeness | SAG-AFTRA's 2023 deal: no digital replica of an actor without consent and pay. | No real face or voice without written consent. |
+| Copyright and creators | Disney, Universal and Warner Bros. Discovery v. Midjourney, 2025. | Never prompt a named film, artist or character. |
+| Deepfakes and misinformation | Arup lost HK$200 million to a deepfake video call. | No realistic fakes of real people or events. |
+| Jobs and income | CISAC: 21% of audiovisual creators' income at risk by 2028. | Credit and pay the humans in your pipeline. |
+| Bias and representation | Bloomberg: 5,100 Stable Diffusion faces made CEOs white men and fast-food workers dark-skinned. | Cast on purpose; check who plays which role. |
+| Environmental cost | One 5-second clip ≈ an hour of a microwave (MIT Technology Review). | Draft at 480p; upgrade only the keepers. |
+| Transparency and labels | Singapore bans deepfakes of election candidates (2024 amendment Act). | AI label on at upload, every time. |
+
 ### Topic 3 recap
 
 #### Kopi & Coins Is Now a Studio, Not a One-Off
 
-Kopi & Coins is a studio, not a one-off.
+Your studio now plans, shoots, checks and publishes. You approve.
 
 - **Repeatable — Lab 6** — Your own compliance skill, a remedial plan and a v3 that passes.
 - **Published — Lab 7** — Your capstone short film, from idea to a private upload with the AI label on, in one session.
 - **Adopted** — An adoption plan with a baseline, a pilot, metrics and governance.
+- **Accountable** — Seven studio rules: consent, copyright, deepfakes, jobs, bias, energy and the AI label.
 
 ## Course Summary
 
@@ -2167,6 +2199,14 @@ Two days, one Claude studio, one series.
 - Business Insider (Nov 2023) Meet the AI model earning up to $11,000 a month — https://www.businessinsider.com/ai-influencer-aitana-clueless-agency-tech-spain-2023-11
 - Theoretically Media (2 Nov 2026) PLANET HELL, AI sci-fi short (Seedance 2.5) — https://www.youtube.com/watch?v=1yLAbK5F3E8
 - LahLah Video install scripts (Mac and Windows) — https://github.com/alfredang/LahLahVideo#1-minute-install
+- CNN (4 Feb 2024) Finance worker pays out $25 million after video call with deepfake "chief financial officer" — https://www.cnn.com/2024/02/04/asia/deepfake-cfo-scam-hong-kong-intl-hnk
+- CISAC / PMP Strategy (Dec 2024) Study on the economic impact of generative AI in music and audiovisual — https://www.cisac.org/services/reports-and-research/cisacpmp-strategy-ai-study
+- MIT Technology Review (20 May 2025) We did the math on AI's energy footprint — https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech
+- CNBC (11 Jun 2025) Disney and Universal sue Midjourney for AI copyright infringement — https://www.cnbc.com/2025/06/11/disney-universal-midjourney-ai-copyright.html
+- AP News (Sept 2025) Warner Bros. sues Midjourney for copyright infringement — https://apnews.com/article/warner-bros-midjourney-ai-copyright-lawsuit-dc-studios-b87d80d7b4a4dfdcf0ee149d30830551
+- Bloomberg (2023) Generative AI takes stereotypes and bias from bad to worse — https://www.bloomberg.com/graphics/2023-generative-ai-bias
+- SAG-AFTRA (2023) TV/Theatrical contract: AI and digital replica FAQs — https://www.sagaftra.org/sites/default/files/sa_documents/AIFAQs.pdf
+- Elections (Integrity of Online Advertising) (Amendment) Act 2024, Singapore Statutes Online — https://sso.agc.gov.sg/Acts-Supp/34-2024/Published/20241121?DocDate=20241121
 
 ## Support
 

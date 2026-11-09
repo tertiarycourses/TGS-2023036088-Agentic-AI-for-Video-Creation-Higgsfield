@@ -1,5 +1,13 @@
 # Courseware Changelog
 
+## v6.2 - 9 November 2026 — Claude + Higgsfield edition
+
+- Topic 3 now ends with the core ethical issues of GenAI video, before the recap. Slide 173 gives four verified figures: the Arup deepfake call (US$25M / HK$200M); CISAC/PMP Strategy (21% of audiovisual creators' revenue at risk by 2028); MIT Technology Review (3.4 MJ per 5-second clip); and three studios suing Midjourney (Disney and Universal, Jun 2025; Warner Bros. Discovery, Sept 2025). Slide 174 gives seven studio rules: consent, copyright, deepfakes, jobs, bias, energy and labelling (incl. Singapore's 2024 election deepfake ban). The LG gives them their own section; sources were added.
+- New slide 7, "Login to LMS and Download Course Material", with the real TMS sign-in screenshot after the Ground Rules. The Topic 3 recap adds an "Accountable" card. Deck 183 slides.
+- Day 2 afternoon re-timed: the publishing lecture is 3:00-3:15, Lab 7 keeps its 55 minutes (3:15-4:10), and ethics and the summary run 4:10-4:30.
+- The deck now opens in PowerPoint without the "found a problem with content… Repair" prompt: the LMS slide's broken template links (`rIdundefined`) are relinked to lms-tms.tertiaryinfotech.com, and `presentation.xml` is in schema order. The build fails if either fault returns.
+- Assessment papers unchanged.
+
 ## v6.1 - 9 November 2026 — Claude + Higgsfield edition
 
 - Topic 1 restructured: history of AI, then the impact of AI on video (Owl & Co., Billboard, Business Insider and Higgsfield figures) and five use cases (AI movie, micro-drama, singer, influencer, marketing video) with YouTube examples played in the slide (PLANET HELL plus four Shorts).
