@@ -10,7 +10,7 @@ Turn an idea into a published short video in two days. You set up Claude Desktop
 | Duration | 2 days, 16 hours (14 training hours + 2 assessment hours) |
 | Class time | 9:30 AM – 6:30 PM |
 | Version | v6.3, Claude + Higgsfield edition, 28 November 2026 |
-| Other edition | v5.2, Flova + Hermes — [TGS-2023036088-Agentic-AI-for-Video-Creation-Flova](https://github.com/tertiarycourses/TGS-2023036088-Agentic-AI-for-Video-Creation-Flova) |
+| Other editions | v7.0, Meta Muse — [TGS-2023036088-Agentic-AI-for-Video-Creation-Muse](https://github.com/tertiarycourses/TGS-2023036088-Agentic-AI-for-Video-Creation-Muse); v5.2, Flova + Hermes — [TGS-2023036088-Agentic-AI-for-Video-Creation-Flova](https://github.com/tertiarycourses/TGS-2023036088-Agentic-AI-for-Video-Creation-Flova) |
 | Registration | [View course details and register](https://www.tertiarycourses.com.sg/wsq-agentic-ai-for-video-creation.html) |
 | Funding | Up to 70% SkillsFuture funding for eligible Singapore Citizens and PRs (50% baseline; 70% for SMEs and learners aged 40 and above). Eligibility and terms apply. |
 
