@@ -24,3 +24,10 @@ courseware/AP-*
 **/FG-*
 **/Assessment_Plan_*
 **/AP-*
+
+# Office lock files and stale local bundles
+~$*
+labs.zip
+# superseded deck kept locally while the owner has it open; Drive/FG/AP push log
+courseware/PPT-*-v6.2.*
+courseware/pushed_links.json

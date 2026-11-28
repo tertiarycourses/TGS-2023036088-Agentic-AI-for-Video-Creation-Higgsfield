@@ -1,5 +1,12 @@
 # Courseware Changelog
 
+## v6.3 - 28 November 2026 — Claude + Higgsfield edition
+
+- Skills extracted from five micro-drama workflows on YouTube (Higgsfield AI, Andy Lo, Roboverse x2, Mira AI). New `reference-sheets` skill (one film look; grey three-panel character sheets with one face; empty three-quarter locations; props in every state; saved as Higgsfield Elements) and `video-edit` skill (LahLah Video through its Claude extension, entirely in Claude with a tested FFmpeg script, or Higgsfield's montage workflow). `storytelling`, `storyboard`, `video-script`, `higgsfield-video` and `platform-publish` upgraded (five story rules and show notes; key frames; scene prompt rules; lock the opening; fix only what is broken; covers and trailers). Skill ZIPs are now built from `build/kit/skills/` at build time.
+- Labs 1-5 and 7 updated (seven skills in Lab 1; sheet plan in Lab 3; Lab 4 prompts A-E; Lab 5 cuts v1 with `video-edit`). New `labs/skills/` (8 ZIPs), `labs/instruction.pdf` and the prompt link page `labs/prompts.html`. LahLah Video installs with `--with-claude`.
+- New slides: Five Story Rules, One Face per Sheet, Six Lines That Stop the Model Improvising, Three Ways to Cut; the skills table now lists eight skills; the production-run flow and the labs screenshots refreshed. Camera moves come from `editing_room_list_presets` (Higgsfield retired `presets_show`). Deck 188 slides.
+- The folder is now `courseware_higgsfield_claude/`. Long YouTube tutorials are cited by title only for learners. Assessment papers unchanged.
+
 ## v6.2 - 9 November 2026 — Claude + Higgsfield edition
 
 - Topic 3 now ends with the core ethical issues of GenAI video, before the recap. Slide 173 gives four verified figures: the Arup deepfake call (US$25M / HK$200M); CISAC/PMP Strategy (21% of audiovisual creators' revenue at risk by 2028); MIT Technology Review (3.4 MJ per 5-second clip); and three studios suing Midjourney (Disney and Universal, Jun 2025; Warner Bros. Discovery, Sept 2025). Slide 174 gives seven studio rules: consent, copyright, deepfakes, jobs, bias, energy and labelling (incl. Singapore's 2024 election deepfake ban). The LG gives them their own section; sources were added.

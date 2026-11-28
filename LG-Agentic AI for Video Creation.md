@@ -1,6 +1,6 @@
 # Agentic AI for Video Creation — Learner Guide
 
-TGS-2023036088 · Version 6.2 · Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
+TGS-2023036088 · Version 6.3 · Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
 
 ## How to Use This Guide
 
@@ -26,7 +26,7 @@ Episode 1, The Rainy-Day Tin, teaches the emergency fund. Episode 2, Daniel's Bo
 
 Over two days you build the studio in Claude Desktop and take the series from an idea to a published episode:
 
-- Set up — Claude Desktop with five video skills, Higgsfield and LahLah Video (Lab 1)
+- Set up — Claude Desktop with seven video skills, Higgsfield and LahLah Video (Lab 1)
 - Plan — Claude writes the story, storyboard and plan; you approve (Labs 2-3)
 - Make — Claude drives Higgsfield; you edit in LahLah Video (Labs 4-5)
 - Scale — a compliance skill, then your own short film from idea to a private upload (Labs 6-7)
@@ -60,7 +60,7 @@ Over two days you build the studio in Claude Desktop and take the series from an
 
 ## Topic 1 — Creative Strategy and End-to-End Video Production with Agentic AI
 
-Slides 23–103 · LU1 · **LO1:** Develop editing strategies and work plans to achieve creative vision.
+Slides 23–104 · LU1 · **LO1:** Develop editing strategies and work plans to achieve creative vision.
 
 **Knowledge:** K1 — Types of quality issues in video content
 
@@ -413,6 +413,20 @@ Short-form still needs a beginning, middle and end — compressed.
 1. **Payoff  45-55 s** — Six months later, the next shock is calm.
 1. **End card  55-60 s** — The call to action and the disclaimer.
 
+#### Five Story Rules That Stop the Swipe
+
+Making an AI drama is easy; making one people finish is hard. Andy Lo reports that about 220,000 AI dramas came out on Douyin in the first half of 2026 and fewer than one in 200 passed 100 million views (his figures, citing DataEye; awaiting verification). His five rules: open on a question and hold the answer back; make us care by showing the hero being fair and hurt for it; let the viewer know about a danger the character cannot see; make every beat turn, linked by "but" or "therefore"; and pay off before you open a bigger question. The storytelling skill checks every beat against them and rewrites only the beats that fail.
+
+Fewer than 1 in 200 of 220,000 Douyin AI dramas passed 100M views (Andy Lo, citing DataEye).
+
+| Rule | The test | Episode 1 |
+|---|---|---|
+| Question first | Open on a moment that makes us ask why; hold the answer back. | The laptop dies the night before the pitch. |
+| Make us care | The hero is kind or fair and gets hurt for it. | Rachel stays late for the client; her laptop dies anyway. |
+| The viewer knows more | Show a danger the character cannot see. | We see $312 in her account before she admits it. |
+| Every beat turns | Link beats with "but" or "therefore", never "and then". | She asks Ah Ma, but Ah Ma opens the tin. |
+| Payoff, then reopen | Give the win, then a bigger question. | The cracked phone is handled; Daniel's bonus is next. |
+
 #### Writing a Short-Form Script
 
 A script for the eye and the thumb, not the page.
@@ -601,8 +615,8 @@ Claude Desktop needs three things set up once. Skills are folders with a SKILL.m
 
 Three things you set up once in Claude Desktop — then every lab is one prompt.
 
-- **Skills — the studio's know-how** — Five ZIPs you upload once: storytelling, storyboard, video-script, higgsfield-video, platform-publish. Claude loads one when the task matches, or when you name it.
-- **Connector — Higgsfield over MCP** — Customize > Connectors > Add custom connector, URL https://mcp.higgsfield.ai/mcp. Claude gets balance, models_explore, presets_show, generate_image, generate_video_batch, jobs_wait.
+- **Skills — the studio's know-how** — Seven ZIPs you upload once, from storytelling and reference-sheets to video-edit and platform-publish. Claude loads one when the task matches, or when you name it.
+- **Connector — Higgsfield over MCP** — Customize > Connectors > Add custom connector, URL https://mcp.higgsfield.ai/mcp. Claude gets balance, models_explore, editing_room_list_presets, generate_image, generate_video_batch, jobs_wait.
 - **Project — one per video** — Instructions, the studio brief and every approved file, named 01-idea__ to 06-publish__. Its twin is a Higgsfield folder with the same name.
 
 #### Idea to Upload: the Pipeline You Build
@@ -621,7 +635,7 @@ Seven stages, one skill or tool each — and you approve before any credit is sp
 
 #### The Higgsfield Tools Claude Calls
 
-The Higgsfield connector exposes tools Claude calls on your behalf: balance for credits, models_explore for today's models and costs, presets_show for camera presets, generate_image for reference stills, generate_video_batch for up to 12 shots at once, and jobs_wait for status and result links. Tool names come from the hosted server's catalogue; check the live list before each class.
+The Higgsfield connector exposes tools Claude calls on your behalf: balance for credits, models_explore for today's models and costs, editing_room_list_presets for camera moves, generate_image for reference stills, generate_video_batch for up to 12 shots at once, and jobs_wait for status and result links. Tool names come from the hosted server's catalogue; check the live list before each class.
 
 One custom connector — https://mcp.higgsfield.ai/mcp — gives Claude these tools. You never type a tool name; the skills do.
 
@@ -629,7 +643,7 @@ One custom connector — https://mcp.higgsfield.ai/mcp — gives Claude these to
 |---|---|---|
 | balance | Credits left and the current plan. | Labs 1, 4 |
 | models_explore | Today's video and image models, with what each costs. | Labs 1, 4, 7 |
-| presets_show | Camera presets by name, for each shot's move. | Labs 1, 4 |
+| editing_room_list_presets | Camera moves by name (Dolly in, Crash zoom in, 360 orbit). | Labs 1, 4 |
 | generate_image | Reference stills for characters, places and props. | Lab 4 |
 | generate_video_batch | Up to 12 shots in parallel; returns job IDs. | Labs 4, 7 |
 | jobs_wait | Status and result links for up to 12 jobs. | Labs 4, 5, 7 |
@@ -674,33 +688,33 @@ Tip: Rather not type? Lab 1 has a prompt: Claude detects your system, shows you 
 
 **Goal:** Install the tools once so every later lab is one prompt away: Claude calls the right skill and the right Higgsfield tool by name.
 
-**You'll produce:** A Claude project "Kopi & Coins – Ep1 micro-drama (TikTok)" with five skills on, Higgsfield connected, the studio brief in its knowledge, and LahLah Video open on your computer
+**You'll produce:** A Claude project "Kopi & Coins – Ep1 micro-drama (TikTok)" with seven skills on, Higgsfield connected, the studio brief in its knowledge, and LahLah Video open and connected to Claude
 
-**Agent:** Claude Desktop — skills, the Higgsfield connector and a project  ·  **Time:** 30 min  ·  **K & A:** K5 (preview)  ·  **Slides:** 68–73
+**Agent:** Claude Desktop — skills, the Higgsfield connector and a project  ·  **Time:** 30 min  ·  **K & A:** K5 (preview)  ·  **Slides:** 69–74
 
-**Lab folder:** labs/lab-01-set-up-your-claude-video-studio/ — assets/skills/storytelling.zip, assets/skills/storyboard.zip, assets/skills/video-script.zip, assets/skills/higgsfield-video.zip, assets/skills/platform-publish.zip, assets/project-ep01-setup.pdf, assets/studio-brief.pdf, assets/setup-checklist.pdf
+**Lab folder:** labs/lab-01-set-up-your-claude-video-studio/ — assets/skills/storytelling.zip, assets/skills/reference-sheets.zip, assets/skills/storyboard.zip, assets/skills/video-script.zip, assets/skills/higgsfield-video.zip, assets/skills/video-edit.zip, assets/skills/platform-publish.zip, assets/project-ep01-setup.pdf, assets/studio-brief.pdf, assets/setup-checklist.pdf
 
 ![Figure](courseware/assets/lg/lab-01-workflow.png)
 
-Figure — Lab 1 workflow (slide 69)
+Figure — Lab 1 workflow (slide 70)
 
 **Why each step matters**
 
-- A skill is a folder with a SKILL.md file: the studio's way of doing one job, written once. Claude loads it only when the task matches, or when you name it — "use the storyboard skill". Five skills cover the whole pipeline: storytelling, storyboard, video-script, higgsfield-video and platform-publish.
-- A connector is an MCP server Claude can call. Higgsfield's connector gives Claude tools such as balance (credits left), models_explore (which video models exist today), presets_show (camera presets), generate_image, generate_video_batch and jobs_wait (status and result links). Every MCP generation spends Higgsfield credits, even on "unlimited" plans.
+- A skill is a folder with a SKILL.md file: the studio's way of doing one job, written once. Claude loads it only when the task matches, or when you name it — "use the storyboard skill". Seven skills cover the whole pipeline: storytelling, reference-sheets, storyboard, video-script, higgsfield-video, video-edit and platform-publish. Lab 6 adds an eighth, your own.
+- A connector is an MCP server Claude can call. Higgsfield's connector gives Claude tools such as balance (credits left), models_explore (which video models exist today), editing_room_list_presets (camera moves), generate_image, generate_video_batch and jobs_wait (status and result links). Every MCP generation spends Higgsfield credits, even on "unlimited" plans.
 - A project keeps one video's instructions, files and chats together. Project knowledge has no folders, so the studio uses filename prefixes instead: 01-idea__, 02-storyboard__, 03-script__, 04-assets__, 05-edit__, 06-publish__.
 - The Higgsfield side mirrors the project: a folder in Higgsfield Assets with the same name. Every reference still and every clip for Episode 1 is moved into it, so nothing lives outside Higgsfield and anyone can trace a shot to its job.
-- Claude is already on your laptop, so let Claude install the editor. The install script picks the right .dmg or .exe, copies it and clears the macOS download warning — no hunting through download pages.
+- Claude is already on your laptop, so let Claude install the editor. The install script picks the right .dmg or .exe, copies it and clears the macOS download warning. With --with-claude it also adds the LahLah Video extension, so Claude can open the edit, run "split here" or "add crossfade", look at a frame and export — the video-edit skill uses it in Lab 5.
 
 **Step-by-step**
 
 1. **Sign up for Higgsfield** — Open the sign-up link on the labs page and start the free 3-day trial (100 credits, usable through the Claude connector), or a paid plan.
 1. **Turn on code and files** — Claude Desktop: Settings > Capabilities > Code execution and file creation.
-1. **Upload five skills** — Customize > Skills > + > Upload a skill. Upload each ZIP in assets/skills and switch it on.
+1. **Upload seven skills** — Customize > Skills > + > Upload a skill. Upload each ZIP in assets/skills (or ../skills) and switch it on.
 1. **Connect Higgsfield** — Customize > Connectors > + > Add custom connector. Name Higgsfield, URL https://mcp.higgsfield.ai/mcp, Connect, sign in.
 1. **Create the project** — + New Project "Kopi & Coins – Ep1 micro-drama (TikTok)". Paste the instructions from project-ep01-setup.pdf; add studio-brief.pdf to its knowledge.
-1. **Test tools and skills** — Prompt A calls balance, models_explore and presets_show (no generation). Prompt B lists the skills in pipeline order.
-1. **Install LahLah Video** — Prompt C: Claude detects Mac or Windows, runs the one-line installer and opens the editor.
+1. **Test tools and skills** — Prompt A calls balance, models_explore and editing_room_list_presets (no generation). Prompt B lists the skills in pipeline order.
+1. **Install LahLah Video** — Prompt C: Claude detects Mac or Windows, runs the one-line installer with --with-claude, opens the editor and adds its Claude extension.
 
 **PROMPT A — test the Higgsfield tools (no generation)**
 
@@ -708,7 +722,7 @@ Figure — Lab 1 workflow (slide 69)
 
 > 1. Call balance and tell me my credits and plan.
 > 2. Call models_explore and recommend two video models for a 9:16, 5-second image-to-video shot: one cheap low-res draft model and one final-quality model, with the credit cost of each at 480p or 720p and at 1080p.
-> 3. Call presets_show and list ten camera presets by name.
+> 3. Call editing_room_list_presets with catalog camera_moves and list ten camera moves by name.
 
 > List every Higgsfield tool you can call, one line each. Do not call any generate_ tool.
 
@@ -717,20 +731,20 @@ Figure — Lab 1 workflow (slide 69)
 > List the skills you can use in this project. For each one give:
 > its name, the job it does, the words in my request that would make you load it, and what it hands to the next skill.
 
-> Then tell me the order the five video skills run in for one episode, from idea to publish.
+> Then tell me the order the seven video skills run in for one episode, from idea to publish.
 
 **PROMPT C — install LahLah Video with Claude**
 
-> Install LahLah Video on this computer. Detect whether I am on macOS or Windows. On macOS run: curl -fsSL https://raw.githubusercontent.com/alfredang/LahLahVideo/main/install/install.sh | bash . On Windows run in PowerShell: irm https://raw.githubusercontent.com/alfredang/LahLahVideo/main/install/install.ps1 | iex . Show me each command before you run it, then confirm that LahLah Video opens.
+> Install LahLah Video and connect it to Claude. On macOS run: curl -fsSL https://raw.githubusercontent.com/alfredang/LahLahVideo/main/install/install.sh | bash -s -- --with-claude . On Windows, in PowerShell: $env:LAHLAH_WITH_CLAUDE='1'; irm https://raw.githubusercontent.com/alfredang/LahLahVideo/main/install/install.ps1 | iex . Show me each command first, then confirm the app opens.
 
 **Check your work**
 
-- ☐  Five skills appear under Customize > Skills and are switched on.
+- ☐  Seven skills appear under Customize > Skills and are switched on.
 - ☐  Higgsfield shows as connected, and Prompt A returned a real credit balance from the balance tool.
-- ☐  Claude named a low-res draft model and a final model from models_explore, with costs, and ten presets from presets_show.
+- ☐  Claude named a low-res draft model and a final model from models_explore, with costs, and ten camera moves from editing_room_list_presets.
 - ☐  The project exists with its instructions saved and studio-brief.pdf in its knowledge.
-- ☐  Claude listed the five skills in pipeline order.
-- ☐  LahLah Video opens on your computer.
+- ☐  Claude listed the seven skills in pipeline order.
+- ☐  LahLah Video opens, and its extension shows under Settings > Extensions in Claude Desktop.
 
 **If it goes wrong**
 
@@ -872,18 +886,19 @@ Tip: The agent can draft the review; the producer owns the decisions.
 
 **You'll produce:** 01-idea__brief, 01-idea__script-v1 and 01-idea__script-review saved to the project knowledge
 
-**Agent:** Claude Desktop — the storytelling skill  ·  **Time:** 50 min  ·  **K & A:** K1, A1  ·  **Slides:** 82–88
+**Agent:** Claude Desktop — the storytelling skill  ·  **Time:** 50 min  ·  **K & A:** K1, A1  ·  **Slides:** 83–89
 
 **Lab folder:** labs/lab-02-plan-the-story-with-claude/ — assets/episode-01-idea.pdf, assets/script-review-template.pdf, assets/sample/script-v1.pdf, assets/sample/script-review.pdf
 
 ![Figure](courseware/assets/lg/lab-02-workflow.png)
 
-Figure — Lab 2 workflow (slide 83)
+Figure — Lab 2 workflow (slide 84)
 
 **Why each step matters**
 
 - One agent is enough here. Planning is a single line of thought — brief, script, review — and the storytelling skill gives Claude the studio's structure for a micro-drama: hook in three seconds, set-up, turn, choice, payoff, end card.
 - The Prompt Builder holds a template for every stage, genre and platform. You change the words in [BRACKETS]; the structure that makes the prompt work stays put.
+- Five story rules keep viewers watching: open on a question, make us care, let the viewer know more than the character, make every beat turn ("but" or "therefore", never "and then"), and pay off before you reopen. They come from creators whose AI dramas reached tens of millions of views (their claims); the skill turns them into a PASS/FAIL table.
 - The brief comes before the script because it fixes the audience, the one message and the rules. A script written without a brief drifts into generic money tips.
 - The script review is the A1 skill: reading a script and deciding which edits will deliver the creative vision — a match cut between the tin and the banking app, a montage for "six months later", a text overlay for the rule.
 - Your decision step matters. Claude proposes; the producer decides. Record why you rejected a suggestion — that note is evidence of judgement.
@@ -893,10 +908,10 @@ Figure — Lab 2 workflow (slide 83)
 1. **Open the project** — Start a new chat inside the Ep1 project. Attach episode-01-idea.pdf.
 1. **Build the prompt** — Open prompt-builder.html: Stage Story, Genre Micro-drama, Platform TikTok. Fill the brackets, Copy, paste — or use Prompt A.
 1. **Brief first** — Prompt A calls the storytelling skill for the creative brief. Correct anything that breaks the studio rules.
-1. **Write the script** — Prompt B: six timed scenes, voice-over, on-screen text and sound for 60 seconds.
+1. **Write the script, check the rules** — Prompt B: six timed scenes for 60 seconds, then a beat-by-beat check against the five story rules; only failing beats are rewritten.
 1. **Review for edits** — Prompt C: for every scene Claude names the edit types it needs and why.
 1. **Forecast quality issues** — Prompt D: the quality issues most likely in each scene and how to prevent them.
-1. **Decide as the producer** — Accept or reject at least two suggestions. Save the three files to project knowledge with the 01-idea__ prefix.
+1. **Decide as the producer** — Accept or reject at least two suggestions. Save the three files with the 01-idea__ prefix, and the show notes as 00-show-notes.
 
 **PROMPT A — creative brief (storytelling skill)**
 
@@ -914,6 +929,8 @@ Figure — Lab 2 workflow (slide 83)
 > hook (0-5s), set-up, turn, choice, payoff, end card (55-60s).
 
 > For each scene give: time range, what we SEE, voice-over or dialogue, on-screen text, and sound (music cue or effect). Keep spoken lines short — under 140 words in total. End card: "Start your rainy-day tin this payday." plus the disclaimer from the studio brief.
+
+> Then check the script against the storytelling skill's five story rules: a table, beat by beat, PASS or FAIL. Rewrite only the beats that fail. Start 00-show-notes: who knows what, and who holds the tin.
 
 **PROMPT C — script review for edits**
 
@@ -935,6 +952,7 @@ Figure — Lab 2 workflow (slide 83)
 
 - ☐  The brief names one audience, one message and the must-avoid rules.
 - ☐  The script has six scenes that add up to exactly 60 seconds.
+- ☐  The five-rule table shows every beat PASS (or a rewrite for each FAIL), and 00-show-notes is saved.
 - ☐  The end card carries the call to action and the disclaimer.
 - ☐  The script review lists the edit types for every scene, with a reason for each.
 - ☐  The quality forecast covers all four groups of issues.
@@ -1038,17 +1056,17 @@ A plan that hits its date has three features.
 
 **You'll produce:** 02-storyboard__ep01-approved.html, the asset bible, editing standards and work-plan.csv in the project
 
-**Agent:** Claude Desktop — the storyboard skill and artifacts  ·  **Time:** 60 min  ·  **K & A:** A2, A3  ·  **Slides:** 95–102
+**Agent:** Claude Desktop — the reference-sheets and storyboard skills, artifacts  ·  **Time:** 60 min  ·  **K & A:** A2, A3  ·  **Slides:** 96–103
 
 **Lab folder:** labs/lab-03-storyboard-standards-and-work-plan/ — assets/character-bible-template.pdf, assets/storyboard-template.html, assets/editing-standards-template.pdf, assets/work-plan-template.csv, assets/sample/storyboard-approved.html, assets/sample/editing-standards.pdf
 
 ![Figure](courseware/assets/lg/lab-03-workflow.png)
 
-Figure — Lab 3 workflow (slide 96)
+Figure — Lab 3 workflow (slide 97)
 
 **Why each step matters**
 
-- An asset bible lists the traits that must never change — face, hair, glasses, clothes, the prop. Video models forget; repeating the same five traits in every shot prompt, and animating from an approved reference still, is how you keep Rachel recognisable.
+- A reference sheet is one approved picture every later shot attaches. A character sheet sits on plain grey with three panels — full body front, full body back, face close-up — and the front hides the face, so the model sees exactly one face. Locations are empty, wide, three-quarter views; props show every angle and state the story needs. If it appears twice, it gets a sheet. Today you plan them; Lab 4 makes them.
 - The storyboard skill writes a self-contained HTML artifact: one card per shot with size, angle, camera move, action, dialogue, on-screen text, sound, asset references and the Higgsfield prompt. Artifacts block outside images and video, so the board stays text and colour — and loads anywhere.
 - The approval gate is the point of the artifact. The skill stops and waits; the higgsfield-video skill will refuse to generate until it finds an approved storyboard and script.
 - Editing standards are the A2 skill: guidelines every editor (and every agent) follows, written against legal requirements — copyright, personal data, fair money messaging, AI labelling — and platform standards such as loudness, safe areas and captions.
@@ -1056,7 +1074,7 @@ Figure — Lab 3 workflow (slide 96)
 
 **Step-by-step**
 
-1. **Lock the characters** — Prompt A: the asset bible — five fixed traits each for Rachel, Ah Ma and the blue tin, plus a reference prompt for each.
+1. **Plan the sheets** — Prompt A: reference-sheets in plan mode — a film look and a sheet prompt per character, place and prop.
 1. **Storyboard as an artifact** — Prompt B calls the storyboard skill. Claude opens a shot-card storyboard marked DRAFT beside the chat.
 1. **Pick the camera language** — In the Prompt Builder (Stage Storyboard), tick shot sizes, angles and camera moves for each shot and paste them in as changes.
 1. **Review, then approve** — Prompt C requests changes. Only when every shot is right, reply APPROVED; the banner turns green.
@@ -1064,13 +1082,13 @@ Figure — Lab 3 workflow (slide 96)
 1. **Plan the post-production** — Prompt E gives a work plan; save it as work-plan.csv and set real dates.
 1. **Peer review** — Swap storyboards with a partner. Each names one continuity risk in the other's board.
 
-**PROMPT A — character and asset bible**
+**PROMPT A — plan the reference sheets (reference-sheets skill)**
 
-> Create the asset bible for Kopi & Coins.
+> Use the reference-sheets skill in plan mode: no generation.
 
-> For Rachel Tan (29), Ah Ma (74) and the blue butter-cookie tin, give: role in the story, five visible traits that must never change (face, hair, clothing, accessories, colours), how they move and speak, and one reference-image prompt each (front view, neutral light, plain background, 9:16).
+> Film look for every prompt: warm slice-of-life look, soft natural window light, kopi brown, cream and teal accents, gentle film grain, Singapore HDB interiors.
 
-> Rachel: shoulder-length black hair, round tortoiseshell glasses, mustard-yellow cardigan over a white T-shirt. Ah Ma: short silver permed hair, jade bangle, floral blouse. Save it to project knowledge as 02-storyboard__asset-bible.
+> Plan sheets for Rachel Tan (29), Ah Ma (74), the HDB living room, Rachel's desk at night and the blue butter-cookie tin. Characters: five traits that never change, one signature detail nobody else has, and a voice line. Rachel: shoulder-length black hair, round tortoiseshell glasses, mustard-yellow cardigan over a white T-shirt. Ah Ma: short silver permed hair, jade bangle on the left wrist, floral blouse. Write each sheet prompt with the skill's rules (grey, three panels, one face; empty three-quarter rooms; the tin's six states). Save it as 02-storyboard__asset-bible.
 
 **PROMPT B — storyboard artifact (storyboard skill)**
 
@@ -1113,7 +1131,7 @@ Figure — Lab 3 workflow (slide 96)
 
 **Check your work**
 
-- ☐  The asset bible fixes five visible traits each for Rachel, Ah Ma and the tin, with a reference prompt each.
+- ☐  The asset bible holds one film look line, five fixed traits and a signature detail per character, and a sheet prompt for each character, place and prop that follows the one-face rule.
 - ☐  The storyboard artifact has six to eight shot cards, each with one size, one angle, one camera move and one action.
 - ☐  Every card has a continuity line and asset references.
 - ☐  The storyboard banner reads APPROVED, and the approved file is saved as 02-storyboard__ep01-approved.
@@ -1138,13 +1156,13 @@ Standards written down are standards Claude can follow. Standards in your head a
 
 Episode 1 exists on paper — fully planned.
 
-- **Set up — Lab 1** — Five skills, the Higgsfield connector, a project and LahLah Video.
+- **Set up — Lab 1** — Seven skills, the Higgsfield connector, a project and LahLah Video.
 - **Planned — Lab 2** — A creative brief, a 60-second script and a review of the edits each scene needs.
 - **Specified — Lab 3** — An asset bible, an approved storyboard artifact, editing standards and a 10-day work plan.
 
 ## Topic 2 — AI-Assisted Video Editing, Storytelling and Quality Assurance
 
-Slides 104–145 · LU2 · **LO2:** Assess edited footage to enhance storytelling and ensure technical compliance.
+Slides 105–150 · LU2 · **LO2:** Assess edited footage to enhance storytelling and ensure technical compliance.
 
 **Knowledge:** K2 — Types of solutions to rectify quality issues; K3 — Parameters to assess video quality
 
@@ -1161,34 +1179,35 @@ In this topic you will learn:
 
 #### How Claude Produces Episode 1 in Higgsfield
 
-The higgsfield-video skill checks two approvals and a budget, generates one reference still per character and prop, drafts every shot at low resolution, upgrades only the approved drafts to 1080p, asks you to file every job in the project's Higgsfield folder, and hands over download links, lahlah-edit.json and captions.srt.
+The higgsfield-video skill checks two approvals and a budget, has the reference-sheets skill build one-face sheets as Elements and a key frame per shot, drafts the opening first so you can check the look and the voices, drafts the rest at low resolution from the key frames, upgrades only the approved drafts to 1080p, asks you to file every job in the project's Higgsfield folder, and hands over download links, lahlah-edit.json and captions.srt.
 
 The higgsfield-video skill, step by step — it refuses to start without two approvals and a budget.
 
 1. **Approvals** — Storyboard and script both APPROVED.
-1. **Credit plan** — balance + models_explore: cost at draft and at 1080p, plus 30%.
-1. **References** — generate_image: one approved still per character and prop.
-1. **Low-res drafts** — Batch drafts at 480p or 720p; jobs_wait.
+1. **Credit plan** — balance + model prices: draft and 1080p, +30%.
+1. **Sheets and key frames** — reference-sheets: one-face sheets as Elements; a key frame per shot.
+1. **Lock the opening** — Draft the opening first; check look and voices.
+1. **Low-res drafts** — The rest at 480p or 720p from key frames.
 1. **Upgrade the keepers** — Only approved drafts re-made at 1080p.
 1. **File** — Every job moved into the project's Higgsfield folder.
 1. **Hand-off** — Download links, lahlah-edit.json, captions.srt.
 
-#### References: Locking Characters and Props
+#### One Face per Sheet: References That Hold for a Series
 
-Approve one reference still per character and important prop, then animate every shot from it (image-to-video). For a long series, Higgsfield's Soul ID trains an identity from 5-20 photos — use it only for fictional or consenting people.
+A reference sheet is one approved picture that every later key frame and clip attaches. Character sheets sit on plain mid-grey with three panels: full body front with the face hidden, full body back and a face close-up. Hiding the face on the front panel leaves exactly one face for the model to copy. Each character gets one signature detail nobody else has. Locations are empty, wide three-quarter views that show the layout; props show every angle and state the story needs. The reference-sheets skill builds them in Higgsfield, using its /character-sheet workflow where available, and saves each approved sheet as an Element. For a long series, Soul ID trains an identity from 5-20 photos: fictional or consenting people only.
 
-The single biggest lever for consistency in AI video.
+If it appears twice, it gets a sheet. The reference-sheets skill builds each one once, in Higgsfield.
 
-- **Still first** — generate_image makes a front-view still of Rachel from the asset bible. You pick one; it becomes @Rachel.
-- **Animate from the still** — Every shot is image-to-video from that still, so the face is never re-invented.
-- **Soul ID for a long series** — Train an identity from 5-20 photos in about 10 minutes — fictional or consenting people only.
-- **Props are characters too** — The blue tin gets its own still: same colour, same dent, labels added in the editor.
+- **Characters: grey, three panels** — Full body front with the face hidden, full body back, face close-up. One face, so the model never picks between two.
+- **Places: empty and three-quarter** — A wide view that shows the layout, so a new angle does not make the model guess the room.
+- **Props: every state** — The blue tin closed, open, envelopes out, the dent up close. Labels go on in the edit.
+- **Saved as Elements** — Each approved sheet is an Element every key frame and clip attaches, Episode 1 to Episode 9.
 
 #### Camera Presets That Change the Feeling
 
 Higgsfield names 64 camera presets. Naming one in a shot prompt — Dolly In to build focus, Crash Zoom In for shock, Crane Up for release — changes how the viewer feels about the moment. Where no preset fits, describe the move in plain words.
 
-Name the preset in the prompt; Claude matches it with presets_show. Seven of Higgsfield's 64:
+Name the preset in the prompt; Claude matches it with editing_room_list_presets. Seven of Higgsfield's 64:
 
 | Preset | What the camera does | Episode 1 shot |
 |---|---|---|
@@ -1223,6 +1242,21 @@ tense mood, muted teal-and-amber grade,
 camera: Dolly In, slow, 50mm, 9:16,
 no on-screen text, no logos
 ```
+
+#### Six Lines That Stop the Model Improvising
+
+Video models fill every gap you leave. Name everyone in the shot and add "and nobody else". Ask for one continuous shot with no cuts. Give the exact line and say it is spoken exactly as written. Say where each person stands. Describe each voice the same way in every clip. End every line two or three seconds before the clip ends so the edit has a clean join. These come from creators who publish an AI drama episode a day (Andy Lo; Roboverse; Higgsfield's own short-drama breakdown).
+
+From creators who ship an AI drama a day (Andy Lo, Roboverse). The video-script skill writes every one into every clip prompt.
+
+| Write this | Because the model otherwise |
+|---|---|
+| "Rachel and Ah Ma, and nobody else" | Lets a stranger walk into the shot. |
+| "One continuous shot, no cuts" | Adds cuts of its own and breaks your timing. |
+| "spoken in English exactly as written" | Rewrites the line, or switches language. |
+| Where each person stands | Swaps sides, and the 180-degree rule breaks. |
+| The same voice line every time | Gives Ah Ma a new voice in scene 3. |
+| Lines end 2-3 s before the clip | Cuts a word off at the join. |
 
 #### The Prompt Builder: Tick, Fill, Copy
 
@@ -1325,20 +1359,21 @@ Six habits that turn credits into a usable cut.
 
 **You'll produce:** Higgsfield folder "Kopi & Coins – Ep1 micro-drama (TikTok)" with reference stills, drafts and finals; clips saved as S01-SH01.mp4 …; lahlah-edit.json and captions.srt
 
-**Agent:** Claude Desktop + Higgsfield MCP — the video-script and higgsfield-video skills  ·  **Time:** 75 min  ·  **K & A:** K2, A4 (preparation)  ·  **Slides:** 116–122
+**Agent:** Claude Desktop + Higgsfield MCP — the video-script, reference-sheets, storyboard and higgsfield-video skills  ·  **Time:** 75 min  ·  **K & A:** K2, A4 (preparation)  ·  **Slides:** 118–125
 
 **Lab folder:** labs/lab-04-create-episode-1-in-higgsfield/ — assets/scene-prompts-ep01.pdf, assets/cinematic-effects-cheatsheet.pdf, assets/credit-plan-template.csv, assets/sample/lahlah-edit.json, assets/sample/captions.srt, assets/sample/status-table.pdf
 
 ![Figure](courseware/assets/lg/lab-04-workflow.png)
 
-Figure — Lab 4 workflow (slide 117)
+Figure — Lab 4 workflow (slide 119)
 
 **Why each step matters**
 
 - The video-script skill turns each storyboard card into a shot that a model can make: one action, the asset's five traits, one camera move, the lighting and grade, and the aspect ratio. It writes an image-to-video prompt (animate from a reference still) and a text-to-video fallback.
-- Cinematic effects are Higgsfield's named camera presets — Dolly In, Crash Zoom In, Whip Pan, 360 Orbit, Crane Up, FPV Drone, Bullet Time and 57 more. Claude matches each shot to a preset from presets_show; where no preset fits, it writes the move into the prompt in plain words.
+- Cinematic effects are Higgsfield's named camera presets — Dolly In, Crash Zoom In, Whip Pan, 360 Orbit, Crane Up, FPV Drone, Bullet Time and 57 more. Claude matches each shot to a preset from editing_room_list_presets; where no preset fits, it writes the move into the prompt in plain words.
 - Draft low, finish high. Higgsfield prices by model, length and resolution: an 8-second Kling 3.0 shot at 720p costs about 16 credits; an 8-second Seedance 2.5 shot at 1080p about 72. Test framing, action and continuity on cheap low-res drafts, then spend high-res credits only on the shots you keep.
-- References first is the consistency rule: approve one still per character and prop, then animate every shot from that still. A face that never has to be re-invented cannot drift.
+- Sheets first, then key frames: approve one sheet per character, place and prop, draw each shot as a still from them, and animate every shot from its key frame. Pictures cost a fraction of video, so you fix faces and framing while they are cheap.
+- Every scene prompt follows the same rules: name everyone in shot and add "and nobody else"; one continuous shot, no cuts; the exact line, "spoken in English exactly as written"; where each person stands; a camera move; the line ends 2-3 seconds before the clip does. Generate the opening first: a voice set wrong there carries into every later clip.
 - Higgsfield files MCP generations in Assets. Make a folder with the project's name and Move every job into it — the skill lists the job IDs. Claude cannot fetch the MP4s itself; you click each result link and save the clip.
 
 **Step-by-step**
@@ -1346,10 +1381,10 @@ Figure — Lab 4 workflow (slide 117)
 1. **Script the shots** — Prompt A calls the video-script skill: shots, VO, asset descriptions and two video prompts per shot, as an artifact.
 1. **Add cinematic effects, approve** — Prompt Builder (Stage Scene creation): tick camera presets, angles, lens, lighting, grade; paste as changes; reply APPROVED.
 1. **Agree the budget** — Prompt B calls the higgsfield-video skill: balance, models_explore, a credit table at draft and final resolution.
-1. **References first** — Claude calls generate_image for Rachel, Ah Ma and the tin. Pick one still each.
-1. **Draft every shot low-res** — Cheap model, 480p or 720p, generate_video_batch then jobs_wait. Fix the story here, where a re-roll is cheap.
-1. **Upgrade the keepers** — Prompt C re-makes only the approved drafts at 1080p on the final model, from the same still and prompt.
-1. **File, download, hand off** — Move every job into the Higgsfield folder; save each clip as S01-SH01.mp4 in 05-edit; download lahlah-edit.json and captions.srt.
+1. **Sheets, then key frames** — The reference-sheets skill makes the sheets you planned; approve each. Prompt C draws one key frame per shot; check every face against its sheet.
+1. **Lock the opening, then draft** — Draft the opening scene low-res and check the look and both voices. Then draft the rest at 480p or 720p from the key frames.
+1. **Upgrade the keepers** — Prompt D re-makes only the approved drafts at 1080p on the final model, from the same key frame and prompt.
+1. **Fix, file, hand off** — Prompt E fixes only what is broken and writes lahlah-edit.json and captions.srt; save each clip as S01-SH01.mp4 in 05-edit.
 
 **PROMPT A — shots, assets and video prompts (video-script skill)**
 
@@ -1360,28 +1395,34 @@ Figure — Lab 4 workflow (slide 117)
 > - t2v: fallback with no still.
 
 > Scene prompt formula:
-> [SHOT_SIZE] [ANGLE] of [SUBJECT], [ACTION], in [LOCATION_TIME], [LIGHTING], [MOOD], [COLOUR_GRADE], camera: [CAMERA_MOVE], [LENS], 9:16, no on-screen text, no logos.
+> [SHOT_SIZE] [ANGLE] of [SUBJECT], [ACTION], in [LOCATION_TIME], [LIGHTING], [MOOD], [COLOUR_GRADE], camera: [CAMERA_MOVE], [LENS], 9:16, no on-screen text, no logos. Apply the skill's scene prompt rules: everyone named "and nobody else", one continuous shot, exact lines spoken as written, each voice line, lines end 2-3 s before the clip.
 
 > Show it as an HTML artifact marked DRAFT and stop.
 
-**PROMPT B — budget, references, low-res drafts (higgsfield-video skill)**
+**PROMPT B — budget, then the reference sheets**
 
-> Use the higgsfield-video skill to produce Episode 1.
+> Use the higgsfield-video skill to plan Episode 1.
 
 > 1. Check the storyboard and script are APPROVED.
 > 2. Call balance and models_explore: a cheap draft model (480p or 720p) and a final model (1080p).
-> 3. Credit table: stills, low-res drafts, 1080p upgrades, +30%. Budget [BUDGET] credits. Ask before every batch.
-> 4. On Go: generate_image for Rachel, Ah Ma and the tin; wait for my picks.
-> 5. Draft every shot LOW-RES with generate_video_batch; poll jobs_wait; keep the status table. No 1080p yet.
-> 6. Folder: "Kopi & Coins – Ep1 micro-drama (TikTok)". List the job IDs to Move into it.
+> 3. Credit table: sheets, key frames, low-res drafts, 1080p upgrades, +30%. Budget [BUDGET] credits. Ask before every batch.
+> 4. On Go, use the reference-sheets skill: make the sheets in 02-storyboard__asset-bible, save each one I approve as an Element, and record its ID.
+> 5. Keep everything in one Higgsfield project or folder:
+>    "Kopi & Coins – Ep1 micro-drama (TikTok)".
 
-**PROMPT C — upgrade the keepers to high resolution**
+**PROMPT C — key frames, lock the opening, then drafts**
+
+> Use the storyboard skill to draw one key frame per shot from the approved sheets, with the previous frame attached. Show them in shot order; remake only the frames I reject.
+
+> Then use the higgsfield-video skill: draft the opening scene LOW-RES from its key frames and stop, so I can check the look and Rachel's and Ah Ma's voices. On my OK, draft every other shot LOW-RES from its key frame with generate_video_batch; poll jobs_wait and keep the status table. No 1080p yet.
+
+**PROMPT D — upgrade the keepers to high resolution**
 
 > These drafts are approved: [SHOT_IDS]. Re-generate ONLY these at 1080p on the final model, from the same reference still, the same prompt and the same camera preset. Show the cost first. Leave rejected drafts alone. Add the new job IDs to the status table and the folder list.
 
-**PROMPT D — re-roll one draft, then hand off**
+**PROMPT E — fix only what is broken, then hand off**
 
-> S03-SH01 drifted: the tin has no dent and the labels are garbled. Re-roll this LOW-RES draft only, from the approved tin still, camera Static, no text in the prompt — we add the labels in LahLah Video.
+> S03-SH01 drifted: the tin has no dent and the labels are garbled. Change only that in its prompt and re-roll this LOW-RES draft only, from its key frame and the tin's sheet, camera Static, no text in the prompt — we add the labels in the edit. Everything else stays exactly as it is.
 
 > When every shot is final, write lahlah-edit.json (schema lahlah-edit/1, platform tiktok, 9:16, 30 fps, clips in timeline order with trim_in and trim_out, transitions from the storyboard, captions in timeline seconds) and captions.srt. Give me the 1080p download links in order, named S01-SH01.mp4 and so on, and the total credits spent.
 
@@ -1389,7 +1430,8 @@ Figure — Lab 4 workflow (slide 117)
 
 - ☐  The script artifact is APPROVED, with an i2v and a t2v prompt and one camera move for every shot.
 - ☐  A credit table at draft and final resolution was approved before any generation.
-- ☐  One approved reference still each for Rachel, Ah Ma and the tin.
+- ☐  One approved sheet each for Rachel, Ah Ma, the tin and the HDB living room, saved as Elements — each character sheet with exactly one face.
+- ☐  A key frame for every shot, checked against the sheets; the opening scene drafted and approved (look and voices) before the rest.
 - ☐  Every shot was drafted low-res first; only approved drafts were upgraded to 1080p.
 - ☐  Every still, draft and final sits in the Higgsfield folder named after the project, with its job ID in the status table.
 - ☐  The 1080p clips are saved in 05-edit as S01-SH01.mp4 …, with lahlah-edit.json and captions.srt beside them.
@@ -1587,6 +1629,18 @@ Both cut the episode. Pick by how you like to work.
 - Cannot read lahlah-edit.json — trim by hand.
 - 4K, 60 fps and Pro-badged assets need CapCut Pro.
 
+#### Three Ways to Cut: the video-edit Skill Picks the Route
+
+The video-edit skill reads the same hand-off file in every route. With the LahLah Video extension, Claude opens the edit, gives commands such as "add crossfade", checks a frame and exports while you watch. Entirely in Claude, you upload the clips and FFmpeg in the code sandbox cuts them, draws name cards and captions, ducks the music and reports the measured loudness. Inside Higgsfield, the /video-montage workflow joins the clips with hard cuts in Higgsfield's sandbox. Every route ends with a QC table measured from the file.
+
+One hand-off file, lahlah-edit.json, opens on all three. The recipe is the same: name cards, captions, music under voices, -14 LUFS.
+
+| Route | When | How Claude does it |
+|---|---|---|
+| LahLah Video | The editor is installed (Lab 1). | Its extension: open_handoff, run_command "add crossfade", snapshot a frame, export. |
+| Entirely in Claude | No editor, or a locked-down laptop. | You upload the clips; FFmpeg in Claude's sandbox cuts, captions and measures the MP4. |
+| Inside Higgsfield | The clips are already in Higgsfield. | The /video-montage workflow joins them with hard cuts in Higgsfield's sandbox. |
+
 #### The Technical QC Procedure
 
 Technical QC compares the edited footage with measurable targets: resolution, frame rate, duration, loudness, captions and continuity. Record the actual value, the target and PASS or FAIL, so that anyone can repeat the check.
@@ -1630,17 +1684,18 @@ ffmpeg -i EP01_v1.mp4 -af loudnorm=print_format=summary -f null -
 
 **You'll produce:** EP01_v1.mp4 and EP01_v2.mp4, a story review, a QC report with values, and a fix log
 
-**Agent:** LahLah Video (or CapCut) + Claude Desktop  ·  **Time:** 60 min  ·  **K & A:** K2, K3, A4, A5  ·  **Slides:** 138–144
+**Agent:** Claude Desktop — the video-edit skill, with LahLah Video or entirely in Claude  ·  **Time:** 60 min  ·  **K & A:** K2, K3, A4, A5  ·  **Slides:** 142–149
 
 **Lab folder:** labs/lab-05-edit-review-and-refine-in-lahlah-video/ — assets/mock-clips/S01-SH01.mp4, assets/mock-clips/S02-SH01.mp4, assets/mock-clips/S03-SH01.mp4, assets/mock-clips/S04-SH01.mp4, assets/mock-clips/S05-SH01.mp4, assets/mock-clips/S06-SH01.mp4, assets/mock-clips/music-bed.mp3, assets/mock-clips/lahlah-edit.json, assets/mock-clips/captions.srt, assets/voice-commands.pdf, assets/story-review-template.pdf, assets/qc-checklist.pdf, assets/fix-log-template.csv, assets/sample/qc-report.pdf
 
 ![Figure](courseware/assets/lg/lab-05-workflow.png)
 
-Figure — Lab 5 workflow (slide 139)
+Figure — Lab 5 workflow (slide 143)
 
 **Why each step matters**
 
-- LahLah Video reads the hand-off file Claude wrote: the clips in order, trimmed, with transitions and captions on a 9:16 canvas. CapCut does the same job by hand — import the clips in filename order, then Captions > Import file for the .srt.
+- The video-edit skill reads the hand-off file Claude wrote and cuts it one of two ways. Through the LahLah Video extension, Claude opens the edit, gives commands ("add crossfade"), checks a frame and exports while you watch the timeline. Entirely in Claude, it runs FFmpeg in its code sandbox on clips you upload and hands back the MP4. CapCut still works by hand: import the clips in filename order, then Captions > Import file for the .srt.
+- The edit recipe from working micro-drama makers: each name on screen the first time we meet them, captions above the app buttons for people who watch with the sound off, music under the voices, and for a serial a black-and-white freeze on the last face, one moment before the answer.
 - Voice commands make editing hands-free: press Cmd/Ctrl+K and say "split at 3 seconds", "add crossfade" or "export for TikTok". On a Mac, LahLah Voice types the words for you; on Windows, Win+H does the same.
 - Review twice, separately. The story pass (A4) asks what the viewer feels in each scene. The technical pass (A5) measures each parameter against its target. Mixing them gives a muddled list.
 - Choose the cheapest fix that works (K2): trim or re-order before re-generating; re-mix the audio before replacing the music; add text in the editor instead of generating it; and when you must re-generate, draft the fix at low res before paying for 1080p.
@@ -1648,29 +1703,38 @@ Figure — Lab 5 workflow (slide 139)
 
 **Step-by-step**
 
-1. **Open the edit** — LahLah Video > Open edit > lahlah-edit.json. No credits left? Open mock-clips/lahlah-edit.json instead.
-1. **Finish the rough cut** — Clips speak and music is laid. Sit the music under the voices, add the end card text, check captions.
-1. **Export v1** — Export for TikTok: 1080x1920, 30 fps, H.264 MP4.
-1. **Story pass** — Watch on your phone. Prompt A: a scene-by-scene story review with Claude.
-1. **Technical pass** — Read the export info; Prompt B turns your readings into a QC report with PASS or FAIL.
-1. **Fix three things** — One re-made shot in Higgsfield (Prompt C: low-res draft, then 1080p), one audio fix and one caption or text fix in LahLah Video.
+1. **Pick the route** — LahLah Video through its Claude extension, or entirely in Claude (upload the clips). No credits left? Use mock-clips/lahlah-edit.json.
+1. **Cut v1 with the skill** — Prompt A: the video-edit skill lays the shots, adds name cards, captions and the end card, ducks the music and sets the loudness.
+1. **Export v1** — EP01_v1.mp4 for TikTok: 1080x1920, 30 fps, H.264, about -14 LUFS. Claude reports the measured values.
+1. **Story pass** — Watch on your phone. Prompt B: a scene-by-scene story review with Claude.
+1. **Technical pass** — Read the export info; Prompt C turns your readings into a QC report with PASS or FAIL.
+1. **Fix three things** — One re-made shot in Higgsfield (Prompt D: low-res draft, then 1080p), one audio fix and one caption or text fix in LahLah Video.
 1. **Export v2 and re-check** — Re-run the failed parameters. Record each fix in the fix log.
 
-**PROMPT A — story review**
+**PROMPT A — cut v1 (video-edit skill)**
+
+> Use the video-edit skill on lahlah-edit.json (the one in mock-clips if you have no Higgsfield clips). Route: [LahLah Video | entirely in Claude].
+
+> - Name cards the first time we meet Rachel ("Rachel Tan, 29") and Ah Ma ("Ah Ma, 74").
+> - Captions on every spoken line, two lines at most, above the bottom 35% of the frame.
+> - Music under the voices; end card held 4 s with the call to action and the disclaimer.
+> - Export EP01_v1.mp4 at 1080x1920, about -14 LUFS, and give me the QC table measured from the file.
+
+**PROMPT B — story review**
 
 > I watched EP01_v1 on my phone. Here are my notes per scene:
 > [YOUR NOTES]
 
 > Make a story review table, one row per scene: intended feeling, the feeling it actually creates, and one specific change that would strengthen the story and emotion (pacing, shot order, reaction shot, music, text). Then rank the three changes that matter most.
 
-**PROMPT B — technical QC report**
+**PROMPT C — technical QC report**
 
 > Here are the readings for EP01_v1:
 > resolution [W x H], frame rate [FPS], duration [SECONDS], loudness [LUFS] and true peak [dBTP], caption errors [N], continuity notes [NOTES].
 
 > Check each against the editing standards in this project. Return a table: parameter, value, target, PASS or FAIL, evidence, fix. Use the cheapest fix that works.
 
-**PROMPT C — re-make one shot (higgsfield-video skill)**
+**PROMPT D — re-make one shot (higgsfield-video skill)**
 
 > Use the higgsfield-video skill. Re-make [SHOT_ID] only, from the approved reference still, with this change: [CHANGE]. Camera [CAMERA_MOVE]. Draft it low-res first and show me; only after I approve, upgrade it to 1080p on the final model. Show the cost of each step, file both jobs in the Ep1 Higgsfield folder, and update lahlah-edit.json with the new src.
 
@@ -1688,7 +1752,7 @@ ffmpeg -i EP01_v1.mp4 -af loudnorm=print_format=summary -f null -
 
 **Check your work**
 
-- ☐  EP01_v1.mp4 exported at 1080x1920, 9:16.
+- ☐  EP01_v1.mp4 cut with the video-edit skill (LahLah Video or entirely in Claude), exported at 1080x1920, 9:16, with name cards and captions.
 - ☐  The story review covers every scene with intended vs actual feeling and a specific change.
 - ☐  The QC report has at least six parameters with values, targets and PASS or FAIL.
 - ☐  Three fixes made — one in Higgsfield (drafted low-res first), two in the editor — each in the fix log.
@@ -1719,7 +1783,7 @@ Episode 1 is made, reviewed and fixed.
 
 ## Topic 3 — Workflow Optimisation, Industry Compliance and Emerging Video Technologies
 
-Slides 146–177 · LU3 · **LO3:** Develop remedial actions to ensure industry compliance and facilitate the adoption of new technologies in visual editing.
+Slides 151–182 · LU3 · **LO3:** Develop remedial actions to ensure industry compliance and facilitate the adoption of new technologies in visual editing.
 
 **Knowledge:** K4 — Industry quality standards; K5 — Technologies that improve efficiency and quality of video edits
 
@@ -1740,25 +1804,27 @@ A studio scales when its way of working lives somewhere reusable: skills hold th
 
 Two episodes a week without hiring: put the studio's way of working where Claude can reuse it.
 
-- **Skills hold the know-how** — Six SKILL.md folders: storytelling to publishing, plus your compliance review.
+- **Skills hold the know-how** — Eight SKILL.md folders: storytelling to publishing, plus your compliance review.
 - **Connectors hold the tools** — Higgsfield over MCP today; any other MCP server tomorrow.
 - **Projects hold the memory** — One project and one Higgsfield folder per episode, filed by stage.
 - **Gates keep people in charge** — You approve the board, the script, the budget, the cut and the upload.
 
-#### Six Skills for a Video Studio
+#### Eight Skills Run the Whole Studio
 
-Six skills cover the pipeline: storytelling, storyboard, video-script, higgsfield-video, kopi-compliance-review and platform-publish. Each does one job and hands a named file to the next.
+Eight skills cover the pipeline: storytelling, reference-sheets, storyboard, video-script, higgsfield-video, video-edit, kopi-compliance-review and platform-publish. Each does one job and hands a named file to the next. The labs folder ships all of them as ZIPs, with instruction.pdf and a prompt link page.
 
 Each skill is one job, written once, loaded when the task matches.
 
 | Skill | The job | Hands to |
 |---|---|---|
-| storytelling | Idea to brief, logline, beats and a timed script. | storyboard |
-| storyboard | Shot cards as an HTML artifact; stops for approval. | video-script |
-| video-script | Shots, assets, VO and i2v/t2v prompts with camera presets. | higgsfield-video |
-| higgsfield-video | Budget, references, low-res drafts, 1080p upgrades, folder, hand-off. | LahLah Video or CapCut |
-| kopi-compliance-review | The studio's standards as a repeatable review — your own (Lab 6). | a person who approves |
-| platform-publish | Export, title, hashtags, AI label, private upload plan. | TikTok or YouTube |
+| storytelling | Brief or season plan; five story rules; show notes. | reference-sheets |
+| reference-sheets | One film look; one-face sheets saved as Elements. | storyboard |
+| storyboard | Shot cards to approve, then a key frame per shot. | video-script |
+| video-script | Shots, voices and clip prompts with the six lines. | higgsfield-video |
+| higgsfield-video | Budget, opening first, low-res drafts, 1080p keepers. | video-edit |
+| video-edit | LahLah Video or Claude alone; QC measured from the file. | compliance review |
+| kopi-compliance-review | Your standards as a repeatable review (Lab 6). | platform-publish |
+| platform-publish | Covers, copy, AI label, private upload plan. | TikTok or YouTube |
 
 #### Anatomy of a Skill — SKILL.md
 
@@ -1771,9 +1837,9 @@ A skill is a folder with SKILL.md. This is the one you install in Lab 6 (shorten
 ```
 ---
 name: kopi-compliance-review
-description: Review a Kopi & Coins episode against the studio's
-  standards and industry standards; report findings with
-  evidence, risk and a remedial action. Use before approval.
+description: "Reviews a Kopi & Coins episode against studio
+  and industry standards; reports findings with evidence, risk
+  and a remedial action. Use before any approval or upload."
 ---
 # When to use
 Before an episode goes to human approval or upload.
@@ -1865,13 +1931,13 @@ Tip: The last step is what makes a studio better: fix the process, not just the 
 
 **You'll produce:** kopi-compliance-review skill installed; a compliance report for EP01_v2; a remedial action plan; EP01_v3
 
-**Agent:** Claude Desktop — your own skill: kopi-compliance-review  ·  **Time:** 60 min  ·  **K & A:** K4, A6  ·  **Slides:** 156–161
+**Agent:** Claude Desktop — your own skill: kopi-compliance-review  ·  **Time:** 60 min  ·  **K & A:** K4, A6  ·  **Slides:** 161–166
 
 **Lab folder:** labs/lab-06-compliance-skill-and-remedial-actions/ — assets/skills/kopi-compliance-review.zip, assets/standards.pdf, assets/episode-01-v2-notes.pdf, assets/remedial-action-template.csv, assets/sample/compliance-report.pdf
 
 ![Figure](courseware/assets/lg/lab-06-workflow.png)
 
-Figure — Lab 6 workflow (slide 157)
+Figure — Lab 6 workflow (slide 162)
 
 **Why each step matters**
 
@@ -1993,13 +2059,13 @@ Track these weekly during the pilot. Decide with numbers.
 
 **You'll produce:** Project "Capstone – [FILM TITLE]"; your film exported as EP02_v1.mp4 (the video PP Task 3 asks you to upload); a private or draft upload with the AI label on; an adoption plan
 
-**Agent:** Claude Desktop + Higgsfield + LahLah Video — all skills, platform-publish  ·  **Time:** 55 min  ·  **K & A:** K5, A7  ·  **Slides:** 166–172
+**Agent:** Claude Desktop + Higgsfield + LahLah Video — all skills, platform-publish  ·  **Time:** 55 min  ·  **K & A:** K5, A7  ·  **Slides:** 171–177
 
 **Lab folder:** labs/lab-07-mini-capstone-your-own-short-film/ — assets/short-film-brief-template.pdf, assets/project-capstone-setup.pdf, assets/publish-checklist.pdf, assets/adoption-plan-template.pdf, assets/sample/short-film-brief.pdf, assets/sample/upload-plan.pdf, assets/sample/adoption-plan.pdf, assets/optional/episode-02-brief.pdf
 
 ![Figure](courseware/assets/lg/lab-07-workflow.png)
 
-Figure — Lab 7 workflow (slide 167)
+Figure — Lab 7 workflow (slide 172)
 
 **Why each step matters**
 
@@ -2014,8 +2080,8 @@ Figure — Lab 7 workflow (slide 167)
 1. **Pitch your film** — Any story you like, 20-45 seconds, 3-5 shots, fictional people only. Fill short-film-brief-template.pdf (see the Ah Ma sample).
 1. **New project** — Create "Capstone – [FILM TITLE]" from project-capstone-setup.pdf; add your brief and your standards.
 1. **Idea to approved board** — Prompt A chains storytelling and storyboard: three loglines, then the brief, asset bible and board. Approve it.
-1. **Cast, then shoot** — Prompt B: references saved as Elements, low-res drafts with dialogue in quotes, upgrade the keepers, hard budget.
-1. **Cut and export** — Open lahlah-edit.json in LahLah Video; captions, music under the voices, end card, AI label; export EP02_v1.mp4.
+1. **Cast, then shoot** — Prompt B: reference sheets saved as Elements, key frames, low-res drafts with dialogue in quotes, upgrade the keepers, hard budget.
+1. **Cut and export** — The video-edit skill: LahLah Video or entirely in Claude; captions, music under the voices, end card, AI label; export EP02_v1.mp4.
 1. **Check, publish privately, plan** — Run kopi-compliance-review, then Prompt C (platform-publish, Private or draft) and Prompt D (adoption plan).
 
 **PROMPT A — your idea to an approved storyboard**
@@ -2030,11 +2096,11 @@ Figure — Lab 7 workflow (slide 167)
 
 > Use the video-script skill on the approved storyboard, then the higgsfield-video skill.
 
-> 1. References first: one 9:16 still per character, location and key prop; save the ones I approve as Elements.
+> 1. The reference-sheets skill: one sheet per character (one face), the location (empty) and the key prop; save the ones I approve as Elements, then one key frame per shot.
 > 2. Draft every shot at 480p on Seedance 2.0 Mini, sound on; put each spoken line in quotes with the speaker named.
 > 3. Upgrade to 1080p only the drafts I approve.
 
-> Hard limit: [BUDGET] credits in total; ask before each batch. Higgsfield project: "Capstone – [FILM TITLE]". Finish with the status table, download links, lahlah-edit.json (fps = the clips' frame rate) and captions.srt.
+> Hard limit: [BUDGET] credits in total; ask before each batch. Higgsfield project: "Capstone – [FILM TITLE]". Finish with the status table, download links, lahlah-edit.json (fps = the clips' frame rate) and captions.srt. Then use the video-edit skill to cut EP02_v1.mp4.
 
 **PROMPT C — publish privately (platform-publish skill)**
 
@@ -2053,7 +2119,7 @@ Figure — Lab 7 workflow (slide 167)
 **Check your work**
 
 - ☐  Your capstone project holds the brief, the approved storyboard and the approved script.
-- ☐  References saved as Elements; every shot drafted low-res and the keepers upgraded within budget.
+- ☐  Reference sheets saved as Elements; every shot drafted low-res and the keepers upgraded within budget.
 - ☐  EP02_v1.mp4 exported: your film, 9:16, captions on, AI label on the end card.
 - ☐  The compliance review shows no high-risk findings.
 - ☐  A screenshot shows the private or draft upload with the AI label switched on.
@@ -2133,7 +2199,7 @@ Two days, one Claude studio, one series.
 | + > Connectors (in a chat) | Switch the Higgsfield connector on |
 | + New Project > Set project instructions | Create a project per video |
 | "Use the <skill> skill on …" | Call a skill by name |
-| balance · models_explore · presets_show | Higgsfield tools: credits, models and costs, camera presets |
+| balance · models_explore · editing_room_list_presets | Higgsfield tools: credits, models and costs, camera presets |
 | generate_image · generate_video_batch · jobs_wait | Higgsfield tools: stills, shots, status and result links |
 | curl -fsSL https://raw.githubusercontent.com/alfredang/LahLahVideo/main/install/install.sh / bash | Install LahLah Video (macOS) |
 | irm https://raw.githubusercontent.com/alfredang/LahLahVideo/main/install/install.ps1 / iex | Install LahLah Video (Windows PowerShell) |
@@ -2165,11 +2231,17 @@ Two days, one Claude studio, one series.
 ## References
 
 - Course page — https://www.tertiarycourses.com.sg/wsq-agentic-ai-for-video-creation.html
+- Higgsfield AI (22 Oct 2026) How We Made an AI Short Drama That Looks Like a Real Movie, 19:59 (YouTube)
+- Andy Lo (31 Oct 2026) Micro Dramas Made $11B. Make One a Day With Claude (Full Workflow), 11:53 (YouTube)
+- Roboverse (17 Oct 2026) How to Make VIRAL Micro Dramas With AI (Full Workflow), 24:16 (YouTube)
+- Roboverse (15 Nov 2026) How to Start Making AI Micro Dramas Before 2027 (Full Guide), 19:35 (YouTube)
+- Mira AI (17 Nov 2026) The Only AI Micro Drama Tutorial You Need, 11:45 (YouTube)
+- LahLah Video (GitHub) — https://github.com/alfredang/LahLahVideo
 - Higgsfield — https://higgsfield.ai/
 - Higgsfield — connect Higgsfield to an AI agent (MCP) — https://higgsfield.ai/creator-hub/help-center/integrations/how-do-i-connect-higgsfield-to-ai-agent
 - Higgsfield — what is Higgsfield MCP — https://higgsfield.ai/creator-hub/help-center/integrations/what-is-higgsfield-mcp
 - Higgsfield API docs — https://docs.higgsfield.ai/docs
-- Metics Media (30 Oct 2026) Higgsfield AI Tutorial for Beginners (2026), 24:36 — https://www.youtube.com/watch?v=Mt91SiQotOU
+- Metics Media (30 Oct 2026) Higgsfield AI Tutorial for Beginners (2026), 24:36 (YouTube)
 - Higgsfield Camera Controls — https://higgsfield.ai/camera-controls
 - Higgsfield pricing explained — https://higgsfield.ai/blog/higgsfield-pricing-explained
 - Higgsfield — about (users and generations) — https://higgsfield.ai/about
@@ -2183,8 +2255,8 @@ Two days, one Claude studio, one series.
 - TikTok — AI-generated content — https://support.tiktok.com/en/using-tiktok/creating-videos/ai-generated-content
 - YouTube Help — Disclosing altered or synthetic content — https://support.google.com/youtube/answer/14328491
 - Instagram Help — Reels — https://help.instagram.com/2720958398006062/
-- Isa does AI (2026) How to Make a Micro Drama with AI (Full Guide) — https://www.youtube.com/watch?v=vIksC7naeHo
-- 喆FILM (2026) 过来人 The OGs (AI music video) — https://youtu.be/eKynQcweb7M
+- Isa does AI (2026) How to Make a Micro Drama with AI (Full Guide) (YouTube)
+- 喆FILM (2026) 过来人 The OGs (AI music video) (YouTube)
 - The MacDoctor (6 Nov 2026) MV teardown: 过来人 The OGs, for a Claude + Higgsfield rebuild — supplied by the course owner
 - Deadline (Jun 2026) Microdramas and AI at ReelShort — https://deadline.com/2026/06/microdrama-ai-reelshort-joey-jia-crazy-maple-studio-asia-1236958231
 - EBU R 128 Loudness normalisation and permitted maximum level — https://tech.ebu.ch/publications/r128
@@ -2197,7 +2269,7 @@ Two days, one Claude studio, one series.
 - The Hollywood Reporter (2026) Two-thirds of microdramas released in the latest quarter outside China were AI generated (Owl & Co.) — https://www.hollywoodreporter.com/business/digital/ai-generated-microdramas-two-thirds-all-releases-1236735402
 - Billboard (Sept 2025) AI music artist Xania Monet signs multimillion-dollar record deal — https://www.billboard.com/pro/ai-music-artist-xania-monet-multimillion-dollar-record-deal
 - Business Insider (Nov 2023) Meet the AI model earning up to $11,000 a month — https://www.businessinsider.com/ai-influencer-aitana-clueless-agency-tech-spain-2023-11
-- Theoretically Media (2 Nov 2026) PLANET HELL, AI sci-fi short (Seedance 2.5) — https://www.youtube.com/watch?v=1yLAbK5F3E8
+- Theoretically Media (2 Nov 2026) PLANET HELL, AI sci-fi short (Seedance 2.5) (YouTube)
 - LahLah Video install scripts (Mac and Windows) — https://github.com/alfredang/LahLahVideo#1-minute-install
 - CNN (4 Feb 2024) Finance worker pays out $25 million after video call with deepfake "chief financial officer" — https://www.cnn.com/2024/02/04/asia/deepfake-cfo-scam-hong-kong-intl-hnk
 - CISAC / PMP Strategy (Dec 2024) Study on the economic impact of generative AI in music and audiovisual — https://www.cisac.org/services/reports-and-research/cisacpmp-strategy-ai-study
